@@ -1,5 +1,10 @@
 # Cyclic Substring Problems
 
+## 🔗 GitHub Repository
+[Click here to view the repository](https://github.com/Skynet103/cyclic-substring-problems)
+
+# Cyclic Substring Problems
+
 This repository contains solutions to two DSA problems implemented in Java.
 
 ---
